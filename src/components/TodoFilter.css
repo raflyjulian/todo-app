@@ -1,0 +1,40 @@
+.filter-container {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.filter-container select {
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.2s;
+  background: #fff;
+}
+
+.filter-container select:focus {
+  border-color: #3f6ef8;
+  outline: none;
+  box-shadow: 0 0 5px rgba(63, 110, 248, 0.3);
+}
+
+
+.filter-container input[type="text"] {
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  flex: 1; 
+  transition: 0.2s;
+}
+
+.filter-container input[type="text"]:focus {
+  border-color: #3f6ef8;
+  outline: none;
+  box-shadow: 0 0 5px rgba(63, 110, 248, 0.3);
+}
